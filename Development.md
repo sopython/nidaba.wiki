@@ -17,7 +17,7 @@ When issuing a PR:
 
 ## Installation
 
-Nidaba is written primarily using Python 3.4. The following steps can be used to install it for development:
+Nidaba is written primarily using Python 3.4. The following steps can be used to install it for development (assuming *nix or OS X):
 
 ~~~
 git clone git@github.com:sopython/nidaba.git
