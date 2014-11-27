@@ -14,3 +14,9 @@ When issuing a PR:
 - All new code requires documentation, including *at the very least* docstrings at the top of the function.
 - Please test your modifications using out testing framework to ensure that you haven't broken existing code.
 - If you've written some code that requires tests, **please include them in the PR.** If you don't include tests then there is no way to know that what you've written is correct, or if someone in the future makes a modification of it, whether they have broken your code. If you don't include appropriate tests, we can't accept your PR.
+
+## System Requirements
+
+### Ubuntu (14.04 Trusty Tahr)
+
+Before using the `requirements.txt` and pip to install the required python packages on a fresh Trusty install - you will require the following: `sudo apt-get install libfreetype6-dev python-dev libncurses5-dev libblas-dev liblapack-dev`
