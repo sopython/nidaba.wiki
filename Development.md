@@ -20,9 +20,10 @@ When issuing a PR:
 Nidaba is written primarily using Python 3.4. The following steps can be used to install it for development:
 
 ~~~
-pip install --upgrade setuptools 
 git clone git@github.com:sopython/nidaba.git
 cd nidaba
+pyvenv venv
+. venv/bin/activate
 python setup.py install
 ~~~
 
