@@ -27,6 +27,16 @@ pyvenv venv
 python setup.py install
 ~~~
 
+Once you've got your virtual environment up to speed (downloading the required python packages), you'll need to install extra bits to be able to unit test and develop with tokenisers and stemmers we use. Run the following from the interactive prompt from within your virtual environment:
+
+~~~
+import nltk
+nltk.download() #This will launch a list UI
+d
+all
+q
+~~~
+
 ### System Requirements
 
 #### Ubuntu (14.04 Trusty Tahr)
